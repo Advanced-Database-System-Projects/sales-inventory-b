@@ -160,9 +160,14 @@ http://127.0.0.1:8000/
 - Follow consistent naming conventions.
 - Commit changes using descriptive Git commit messages.
 
-## Project Status
+## Credits
 
-This project is currently under development. Features, database structures, diagrams, and documentation will be updated as development progresses.
+Developed by:
+
+- [Member 1 – Milcahana Montemayor](https://github.com/micahana4)
+- [Member 2 – Keziah Zoe Plural](https://github.com/ravendotnet)
+- [Member 3 – Nicole Ynarhosenne Cabral](https://github.com/nyfastra)
+- [Member 4 – Dayang Natassia Erliya Datu Amir Bahar](https://github.com/natassia05)
 
 ## License
 
